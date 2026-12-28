@@ -1,0 +1,112 @@
+{
+  "raw": 568454,
+  "missing": 0,
+  "subset": 32096,
+  "train": 3200,
+  "test": 1000,
+  "negative": 189,
+  "models": {
+    "TF-IDF + NB": {
+      "macro": 0.6921175346929602,
+      "accuracy": 0.863,
+      "tn": 59,
+      "tp": 804,
+      "fp": 130,
+      "fn": 7
+    },
+    "TF-IDF + logistic": {
+      "macro": 0.7803399731257319,
+      "accuracy": 0.855,
+      "tn": 136,
+      "tp": 719,
+      "fp": 53,
+      "fn": 92
+    },
+    "MiniLM + logistic": {
+      "macro": 0.7173333333333334,
+      "accuracy": 0.788,
+      "tn": 144,
+      "tp": 644,
+      "fp": 45,
+      "fn": 167
+    }
+  },
+  "topics": [
+    "like, taste, just, good",
+    "coffee, cup, cups, strong",
+    "tea, green, green tea, teas",
+    "dog, food, dogs, treats",
+    "amazon, price, product, store",
+    "great, product, taste great, taste"
+  ],
+  "history": [
+    {
+      "year": 2007,
+      "volume": 1218,
+      "stars": 4.349753694581281,
+      "negative": 0.1116584564860427
+    },
+    {
+      "year": 2008,
+      "volume": 1859,
+      "stars": 4.378160301237224,
+      "negative": 0.09467455621301775
+    },
+    {
+      "year": 2009,
+      "volume": 3048,
+      "stars": 4.269028871391076,
+      "negative": 0.12893700787401574
+    },
+    {
+      "year": 2010,
+      "volume": 4746,
+      "stars": 4.191108301727771,
+      "negative": 0.14959966287399915
+    },
+    {
+      "year": 2011,
+      "volume": 9335,
+      "stars": 4.14001071237279,
+      "negative": 0.15297268344938403
+    },
+    {
+      "year": 2012,
+      "volume": 11366,
+      "stars": 4.126517684321661,
+      "negative": 0.15660742565546365
+    }
+  ],
+  "aspects": [
+    {
+      "aspect": "Packaging",
+      "count": 4585,
+      "critical": 951,
+      "rate": 0.2074154852780807
+    },
+    {
+      "aspect": "Delivery",
+      "count": 3728,
+      "critical": 515,
+      "rate": 0.13814377682403434
+    },
+    {
+      "aspect": "Taste",
+      "count": 16981,
+      "critical": 2491,
+      "rate": 0.14669336317060244
+    },
+    {
+      "aspect": "Value",
+      "count": 6524,
+      "critical": 1032,
+      "rate": 0.15818516247700798
+    },
+    {
+      "aspect": "Freshness",
+      "count": 2328,
+      "critical": 431,
+      "rate": 0.18513745704467355
+    }
+  ]
+}
