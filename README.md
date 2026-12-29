@@ -47,7 +47,7 @@ Allow roughly 145 MB of input downloads on first run. Analyze a short English re
 
 ## Validation and scope
 
-Local pytest run — 5 passed in 14.02s. Edge was used to exercise the local interface. Hosted checks run separately. Star ratings are weak labels. Review-level polarity does not validate aspect accuracy. Short strings, negation, sarcasm and indirect phrasing can defeat the rules. The 2012 sample is partial. The index searches training reviews only. Training data may contain names despite basic cleanup. Keep this local and never enter private feedback.
+Local pytest run — 5 passed with warnings treated as errors. Edge was used to exercise the local interface. Hosted checks run separately. Star ratings are weak labels. Review-level polarity does not validate aspect accuracy. Short strings, negation, sarcasm and indirect phrasing can defeat the rules. The 2012 sample is partial. The index searches training reviews only. Training data may contain names despite basic cleanup. Keep this local and never enter private feedback.
 
 **Next experiment** — Label a held-out set of complaint spans and compare per-aspect precision and recall with a trained span classifier.
 
