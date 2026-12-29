@@ -43,6 +43,8 @@ uv venv --python 3.12 --seed
 
 Install uv first or use `python -m venv .venv` with Python 3.12 instead of line one. On Linux use `python3.12 -m venv .venv` and `.venv/bin/python`. Open [the dashboard](http://127.0.0.1:8000) and [interactive API docs](http://127.0.0.1:8000/docs). Stop with Ctrl+C. The report is included for quick viewing. Run the pipeline before testing all features. Rebuild from the repository root. Restart the server after rebuilding.
 
+GitHub Actions runs `python pipeline.py` before pytest. The pipeline verifies the reviews archive and MiniLM files, then fits the classifiers and topic model. The job checks the generated files and fails if any test skips or if `test_embeddings` is missing. To exercise sentiment analysis and semantic search locally, run the pipeline first with network access. The files under `.cache/` stay on the runner.
+
 Allow roughly 145 MB of input downloads on first run. Analyze a short English review containing contrasting clauses. Compare both positive scores, then search by meaning. POST /analyze and /search accept a JSON object with a text string. Longer input passes a language heuristic. Scores are uncalibrated. The search shows cosine similarity and local excerpts.
 
 ## Validation and scope
