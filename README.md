@@ -1,4 +1,4 @@
-# Customer feedback intelligence and sentiment benchmarking
+# Customer Review Sentiment and Complaint Analysis
 
 Identify recurring product complaints, search for similar comments and compare text models on later reviews.
 
@@ -60,4 +60,6 @@ Local pytest run — 5 passed in 14.02s. Edge was used to exercise the local int
 
 [Learning path](LEARNING_GUIDE.md) · [Interview practice](INTERVIEW_GUIDE.md) · [Résumé notes](RESUME_GUIDE.md)
 
-[Karan Sampat Bise](https://github.com/Karanaldo-07) · AI-assisted portfolio project · [MIT code license](LICENSE)
+[Karan Sampat Bise](https://github.com/Karanaldo-07) · [MIT code license](LICENSE)
+
+**Artificial Intelligence Project** · Personal portfolio work. AI tools supported development and documentation.

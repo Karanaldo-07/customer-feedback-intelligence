@@ -1,4 +1,4 @@
-# Learn Customer feedback intelligence and sentiment benchmarking
+# Learning guide · Customer Review Sentiment and Complaint Analysis
 
 Start with Python functions, DataFrame indexing, HTTP and basic probability. Review MiniLM, TF-IDF, NMF, cosine search. Keep a copy of the baseline report before experimenting.
 

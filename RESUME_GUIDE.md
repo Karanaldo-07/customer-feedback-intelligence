@@ -1,8 +1,8 @@
-# Customer feedback intelligence and sentiment benchmarking
+# Customer Review Sentiment and Complaint Analysis
 
 Identify recurring product complaints, search for similar comments and compare text models on later reviews.
 
-List under personal projects. This is AI-assisted work. Use these bullets after reproducing the results and checking that you can explain the code. No employment or production deployment is implied.
+List under personal projects. Use these bullets after reproducing the results and checking that you can explain the code. No employment or production deployment is implied.
 
 - Streamed 568,454 Amazon food reviews and produced an annual low-rating analysis with SQL.
 - Compared three classifiers on a later 1,000-review holdout and obtained 0.717 macro F1 with frozen MiniLM features.
